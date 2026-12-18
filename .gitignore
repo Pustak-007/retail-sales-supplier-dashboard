@@ -1,0 +1,20 @@
+# generated data (re-create with: python scripts/run_all.py)
+data/retail.db
+powerbi/data/fact_sales.csv
+powerbi/data/fact_inventory.csv
+powerbi/data/fact_purchase_orders.csv
+*.db
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.ipynb_checkpoints/
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+~$*.xlsx
+~$*.pptx
