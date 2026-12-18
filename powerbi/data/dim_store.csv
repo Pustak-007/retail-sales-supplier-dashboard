@@ -1,0 +1,13 @@
+store_id,store_name,district,region,format,sqft,sim_annual_growth
+S01,Kowloon Bay,Kwun Tong,Kowloon,Superstore,32000,0.002
+S02,Mong Kok,Yau Tsim Mong,Kowloon,Supermarket,15000,0.067
+S03,Tsuen Wan,Tsuen Wan,New Territories,Superstore,32000,0.031
+S04,Sha Tin,Sha Tin,New Territories,Supermarket,15000,0.05
+S05,Causeway Bay,Wan Chai,Hong Kong Island,Supermarket,15000,-0.07
+S06,Tseung Kwan O,Sai Kung,New Territories,Supermarket,15000,0.12
+S07,Yuen Long,Yuen Long,New Territories,Superstore,32000,-0.002
+S08,Tuen Mun,Tuen Mun,New Territories,Supermarket,15000,0.011
+S09,Aberdeen,Southern,Hong Kong Island,Supermarket,15000,0.053
+S10,Tai Po,Tai Po,New Territories,Express,5000,-0.007
+S11,Sheung Wan,Central & Western,Hong Kong Island,Express,5000,0.017
+S12,Hung Hom,Kowloon City,Kowloon,Express,5000,0.034

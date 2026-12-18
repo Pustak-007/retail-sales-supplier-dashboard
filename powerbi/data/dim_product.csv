@@ -1,0 +1,251 @@
+sku_id,sku_name,category,supplier_id,case_pack,list_price_2024,unit_cost_2024,perishable,sim_declining_line,sim_over_ordered
+P0001,Bananas Small,Fresh Produce,SUP001,6,20.1,14.08,1,0,0
+P0002,Apples Small,Fresh Produce,SUP002,6,33.8,22.56,1,1,0
+P0003,Broccoli Small,Fresh Produce,SUP003,6,37.7,22.93,1,0,0
+P0004,Tomatoes Small,Fresh Produce,SUP002,6,18.6,11.91,1,0,0
+P0005,Choi Sum Small,Fresh Produce,SUP001,6,28.6,20.83,1,0,0
+P0006,Carrots Small,Fresh Produce,SUP002,6,10.9,7.44,1,0,0
+P0007,Oranges Small,Fresh Produce,SUP002,6,19.5,12.76,1,0,0
+P0008,Grapes Small,Fresh Produce,SUP001,6,13.1,9.06,1,0,0
+P0009,Bananas Regular,Fresh Produce,SUP001,6,30.3,21.8,1,0,0
+P0010,Apples Regular,Fresh Produce,SUP002,6,44.0,27.47,1,0,0
+P0011,Broccoli Regular,Fresh Produce,SUP002,6,11.2,7.77,1,0,0
+P0012,Tomatoes Regular,Fresh Produce,SUP002,6,42.5,27.82,1,0,0
+P0013,Choi Sum Regular,Fresh Produce,SUP001,6,35.6,23.8,1,0,0
+P0014,Carrots Regular,Fresh Produce,SUP002,6,8.9,6.09,1,0,0
+P0015,Oranges Regular,Fresh Produce,SUP002,6,21.0,14.49,1,0,0
+P0016,Grapes Regular,Fresh Produce,SUP001,6,8.5,5.98,1,0,0
+P0017,Bananas Large,Fresh Produce,SUP002,6,9.9,5.87,1,0,0
+P0018,Apples Large,Fresh Produce,SUP002,6,42.2,26.46,1,0,0
+P0019,Broccoli Large,Fresh Produce,SUP001,6,24.6,16.01,1,0,0
+P0020,Tomatoes Large,Fresh Produce,SUP001,6,17.2,10.74,1,0,0
+P0021,Choi Sum Large,Fresh Produce,SUP002,6,24.8,15.73,1,0,0
+P0022,Carrots Large,Fresh Produce,SUP001,6,11.8,7.31,1,0,0
+P0023,Oranges Large,Fresh Produce,SUP002,6,24.5,16.15,1,0,0
+P0024,Grapes Large,Fresh Produce,SUP001,6,26.9,18.78,1,0,0
+P0025,Bananas Family Pack,Fresh Produce,SUP002,6,40.4,27.72,1,0,0
+P0026,Pork Belly Small,Meat & Seafood,SUP004,6,52.9,36.11,1,0,0
+P0027,Chicken Wings Small,Meat & Seafood,SUP005,6,130.6,94.79,1,0,0
+P0028,Beef Mince Small,Meat & Seafood,SUP006,6,37.7,27.67,1,0,0
+P0029,Salmon Fillet Small,Meat & Seafood,SUP005,6,36.9,28.23,1,1,0
+P0030,Prawns Small,Meat & Seafood,SUP006,6,129.8,96.61,1,0,0
+P0031,Chicken Thigh Small,Meat & Seafood,SUP004,6,98.9,67.79,1,0,0
+P0032,Pork Belly Regular,Meat & Seafood,SUP005,6,74.1,56.78,1,1,0
+P0033,Chicken Wings Regular,Meat & Seafood,SUP005,6,60.5,43.04,1,0,0
+P0034,Beef Mince Regular,Meat & Seafood,SUP005,6,83.2,57.45,1,0,0
+P0035,Salmon Fillet Regular,Meat & Seafood,SUP005,6,30.4,22.7,1,0,0
+P0036,Prawns Regular,Meat & Seafood,SUP005,6,86.2,63.44,1,0,0
+P0037,Chicken Thigh Regular,Meat & Seafood,SUP005,6,31.8,21.27,1,0,0
+P0038,Pork Belly Large,Meat & Seafood,SUP005,6,49.0,35.66,1,0,0
+P0039,Chicken Wings Large,Meat & Seafood,SUP005,6,35.5,25.91,1,0,0
+P0040,Beef Mince Large,Meat & Seafood,SUP004,6,53.3,36.53,1,0,0
+P0041,Salmon Fillet Large,Meat & Seafood,SUP005,6,62.4,47.21,1,0,0
+P0042,Prawns Large,Meat & Seafood,SUP005,6,110.0,77.71,1,0,0
+P0043,Chicken Thigh Large,Meat & Seafood,SUP004,6,81.5,59.2,1,0,0
+P0044,Pork Belly Family Pack,Meat & Seafood,SUP006,6,85.0,60.99,1,0,0
+P0045,Chicken Wings Family Pack,Meat & Seafood,SUP005,6,60.0,44.55,1,0,0
+P0046,Beef Mince Family Pack,Meat & Seafood,SUP006,6,44.1,30.76,1,0,0
+P0047,Salmon Fillet Family Pack,Meat & Seafood,SUP004,6,69.2,52.12,1,1,0
+P0048,Prawns Family Pack,Meat & Seafood,SUP005,6,37.6,27.53,1,0,0
+P0049,Chicken Thigh Family Pack,Meat & Seafood,SUP005,6,61.3,44.99,1,0,0
+P0050,Pork Belly Twin Pack,Meat & Seafood,SUP005,6,31.1,23.29,1,0,0
+P0051,Fresh Milk Small,Dairy & Chilled,SUP007,12,20.4,15.73,1,0,0
+P0052,Yoghurt Small,Dairy & Chilled,SUP008,12,50.2,36.64,1,0,0
+P0053,Cheese Slices Small,Dairy & Chilled,SUP009,12,16.3,12.56,1,0,0
+P0054,Butter Small,Dairy & Chilled,SUP009,12,12.2,9.75,1,0,0
+P0055,Tofu Small,Dairy & Chilled,SUP009,12,20.9,15.25,1,1,0
+P0056,Eggs Small,Dairy & Chilled,SUP008,12,15.5,12.49,1,0,0
+P0057,Soy Milk Small,Dairy & Chilled,SUP009,12,21.5,17.05,1,1,0
+P0058,Fresh Milk Regular,Dairy & Chilled,SUP007,12,39.5,32.91,1,1,0
+P0059,Yoghurt Regular,Dairy & Chilled,SUP007,12,23.7,18.63,1,0,0
+P0060,Cheese Slices Regular,Dairy & Chilled,SUP007,12,27.5,20.64,1,0,0
+P0061,Butter Regular,Dairy & Chilled,SUP008,12,36.6,27.84,1,0,0
+P0062,Tofu Regular,Dairy & Chilled,SUP007,12,19.8,15.27,1,1,0
+P0063,Eggs Regular,Dairy & Chilled,SUP007,12,41.8,32.13,1,0,0
+P0064,Soy Milk Regular,Dairy & Chilled,SUP007,12,34.4,24.88,1,0,0
+P0065,Fresh Milk Large,Dairy & Chilled,SUP008,12,42.9,32.81,1,0,0
+P0066,Yoghurt Large,Dairy & Chilled,SUP007,12,12.9,10.26,1,0,0
+P0067,Cheese Slices Large,Dairy & Chilled,SUP007,12,12.7,9.48,1,0,0
+P0068,Butter Large,Dairy & Chilled,SUP009,12,20.6,15.19,1,0,0
+P0069,Tofu Large,Dairy & Chilled,SUP007,12,13.8,10.32,1,0,0
+P0070,Eggs Large,Dairy & Chilled,SUP009,12,36.5,28.24,1,0,0
+P0071,Soy Milk Large,Dairy & Chilled,SUP007,12,14.1,10.72,1,0,0
+P0072,Fresh Milk Family Pack,Dairy & Chilled,SUP007,12,30.8,23.44,1,0,0
+P0073,Yoghurt Family Pack,Dairy & Chilled,SUP007,12,24.9,16.37,1,0,0
+P0074,Cheese Slices Family Pack,Dairy & Chilled,SUP007,12,33.0,24.5,1,1,0
+P0075,Butter Family Pack,Dairy & Chilled,SUP007,12,14.6,11.03,1,0,0
+P0076,White Bread Small,Bakery,SUP010,6,25.2,15.01,1,1,0
+P0077,Wholemeal Bread Small,Bakery,SUP011,6,21.3,13.35,1,0,0
+P0078,Croissants Small,Bakery,SUP012,6,26.5,16.5,1,1,0
+P0079,Egg Tarts Small,Bakery,SUP010,6,10.2,6.61,1,0,0
+P0080,Buns Small,Bakery,SUP010,6,32.8,20.6,1,0,0
+P0081,Cake Slice Small,Bakery,SUP011,6,28.3,17.13,1,0,0
+P0082,White Bread Regular,Bakery,SUP010,6,35.1,19.32,1,0,0
+P0083,Wholemeal Bread Regular,Bakery,SUP010,6,30.9,18.5,1,0,0
+P0084,Croissants Regular,Bakery,SUP010,6,10.4,6.11,1,0,0
+P0085,Egg Tarts Regular,Bakery,SUP011,6,12.2,7.76,1,0,0
+P0086,Buns Regular,Bakery,SUP012,6,12.2,7.2,1,0,0
+P0087,Cake Slice Regular,Bakery,SUP010,6,29.0,15.28,1,0,0
+P0088,White Bread Large,Bakery,SUP010,6,19.9,13.07,1,0,0
+P0089,Wholemeal Bread Large,Bakery,SUP011,6,15.7,10.37,1,0,0
+P0090,Croissants Large,Bakery,SUP012,6,11.9,7.16,1,0,0
+P0091,Egg Tarts Large,Bakery,SUP010,6,26.7,17.01,1,0,0
+P0092,Buns Large,Bakery,SUP010,6,14.4,8.74,1,0,0
+P0093,Cake Slice Large,Bakery,SUP011,6,17.2,10.69,1,0,0
+P0094,White Bread Family Pack,Bakery,SUP011,6,14.7,9.13,1,0,0
+P0095,Wholemeal Bread Family Pack,Bakery,SUP010,6,34.4,19.35,1,0,0
+P0096,Croissants Family Pack,Bakery,SUP010,6,16.8,10.22,1,0,0
+P0097,Egg Tarts Family Pack,Bakery,SUP012,6,24.2,14.39,1,0,0
+P0098,Buns Family Pack,Bakery,SUP012,6,24.4,14.97,1,0,0
+P0099,Cake Slice Family Pack,Bakery,SUP010,6,13.5,8.53,1,0,0
+P0100,White Bread Twin Pack,Bakery,SUP010,6,30.9,18.47,1,0,0
+P0101,Dumplings Small,Frozen,SUP013,12,53.6,42.04,0,0,0
+P0102,Ice Cream Small,Frozen,SUP014,12,24.4,16.73,0,0,0
+P0103,Frozen Pizza Small,Frozen,SUP015,12,23.3,16.93,0,0,0
+P0104,Fish Balls Small,Frozen,SUP013,12,53.9,38.95,0,0,0
+P0105,Frozen Veg Small,Frozen,SUP013,12,48.9,35.2,0,0,0
+P0106,Spring Rolls Small,Frozen,SUP013,12,61.3,46.28,0,1,0
+P0107,Dumplings Regular,Frozen,SUP013,12,23.4,15.98,0,0,0
+P0108,Ice Cream Regular,Frozen,SUP013,12,67.5,50.09,0,1,0
+P0109,Frozen Pizza Regular,Frozen,SUP014,12,34.1,26.59,0,0,0
+P0110,Fish Balls Regular,Frozen,SUP015,12,35.6,24.93,0,0,0
+P0111,Frozen Veg Regular,Frozen,SUP014,12,56.1,39.12,0,0,1
+P0112,Spring Rolls Regular,Frozen,SUP013,12,22.1,16.03,0,0,0
+P0113,Dumplings Large,Frozen,SUP014,12,19.9,14.1,0,0,0
+P0114,Ice Cream Large,Frozen,SUP013,12,22.5,16.29,0,0,0
+P0115,Frozen Pizza Large,Frozen,SUP013,12,44.9,35.63,0,0,0
+P0116,Fish Balls Large,Frozen,SUP014,12,67.4,49.12,0,0,0
+P0117,Frozen Veg Large,Frozen,SUP013,12,22.8,16.96,0,0,0
+P0118,Spring Rolls Large,Frozen,SUP015,12,63.4,44.14,0,0,0
+P0119,Dumplings Family Pack,Frozen,SUP013,12,22.6,15.9,0,0,0
+P0120,Ice Cream Family Pack,Frozen,SUP013,12,23.6,16.72,0,0,0
+P0121,Frozen Pizza Family Pack,Frozen,SUP014,12,24.4,17.76,0,0,0
+P0122,Fish Balls Family Pack,Frozen,SUP013,12,23.5,17.78,0,0,1
+P0123,Frozen Veg Family Pack,Frozen,SUP013,12,32.3,24.5,0,1,0
+P0124,Spring Rolls Family Pack,Frozen,SUP014,12,29.2,21.78,0,0,0
+P0125,Dumplings Twin Pack,Frozen,SUP013,12,54.6,43.06,0,0,0
+P0126,Jasmine Rice Small,Grocery (Ambient),SUP016,24,23.7,18.27,0,0,0
+P0127,Instant Noodles Small,Grocery (Ambient),SUP017,24,45.4,36.23,0,0,0
+P0128,Soy Sauce Small,Grocery (Ambient),SUP018,24,66.7,52.67,0,0,0
+P0129,Cooking Oil Small,Grocery (Ambient),SUP017,24,26.9,19.79,0,0,0
+P0130,Pasta Small,Grocery (Ambient),SUP017,24,35.4,28.31,0,0,0
+P0131,Canned Tuna Small,Grocery (Ambient),SUP016,24,35.3,25.37,0,0,0
+P0132,Cereal Small,Grocery (Ambient),SUP017,24,34.2,26.67,0,0,0
+P0133,Jasmine Rice Regular,Grocery (Ambient),SUP017,24,24.0,19.45,0,0,0
+P0134,Instant Noodles Regular,Grocery (Ambient),SUP017,24,67.2,53.47,0,0,0
+P0135,Soy Sauce Regular,Grocery (Ambient),SUP018,24,18.5,14.61,0,0,0
+P0136,Cooking Oil Regular,Grocery (Ambient),SUP018,24,55.7,45.79,0,0,0
+P0137,Pasta Regular,Grocery (Ambient),SUP016,24,14.4,11.66,0,0,0
+P0138,Canned Tuna Regular,Grocery (Ambient),SUP017,24,56.5,45.09,0,0,0
+P0139,Cereal Regular,Grocery (Ambient),SUP016,24,25.1,19.1,0,0,0
+P0140,Jasmine Rice Large,Grocery (Ambient),SUP016,24,40.5,32.45,0,0,0
+P0141,Instant Noodles Large,Grocery (Ambient),SUP017,24,21.2,16.38,0,0,0
+P0142,Soy Sauce Large,Grocery (Ambient),SUP016,24,40.4,33.21,0,1,1
+P0143,Cooking Oil Large,Grocery (Ambient),SUP018,24,29.8,23.03,0,0,0
+P0144,Pasta Large,Grocery (Ambient),SUP017,24,10.2,7.88,0,0,0
+P0145,Canned Tuna Large,Grocery (Ambient),SUP016,24,16.5,13.42,0,0,0
+P0146,Cereal Large,Grocery (Ambient),SUP016,24,51.2,40.05,0,0,0
+P0147,Jasmine Rice Family Pack,Grocery (Ambient),SUP016,24,41.1,31.62,0,0,0
+P0148,Instant Noodles Family Pack,Grocery (Ambient),SUP016,24,25.3,20.73,0,0,0
+P0149,Soy Sauce Family Pack,Grocery (Ambient),SUP016,24,12.7,10.66,0,0,0
+P0150,Cooking Oil Family Pack,Grocery (Ambient),SUP016,24,51.9,41.27,0,0,0
+P0151,Potato Chips Small,Snacks & Confectionery,SUP019,24,28.3,20.21,0,0,0
+P0152,Chocolate Bar Small,Snacks & Confectionery,SUP020,24,8.3,6.03,0,0,0
+P0153,Biscuits Small,Snacks & Confectionery,SUP021,24,30.0,20.63,0,0,0
+P0154,Seaweed Snack Small,Snacks & Confectionery,SUP019,24,25.2,16.78,0,0,0
+P0155,Gummies Small,Snacks & Confectionery,SUP020,24,10.9,7.45,0,0,0
+P0156,Crackers Small,Snacks & Confectionery,SUP020,24,10.6,6.86,0,0,0
+P0157,Potato Chips Regular,Snacks & Confectionery,SUP019,24,16.6,11.41,0,0,0
+P0158,Chocolate Bar Regular,Snacks & Confectionery,SUP019,24,26.8,18.91,0,0,0
+P0159,Biscuits Regular,Snacks & Confectionery,SUP020,24,20.1,14.24,0,0,1
+P0160,Seaweed Snack Regular,Snacks & Confectionery,SUP019,24,31.6,22.16,0,0,0
+P0161,Gummies Regular,Snacks & Confectionery,SUP019,24,13.8,9.38,0,0,0
+P0162,Crackers Regular,Snacks & Confectionery,SUP019,24,16.1,10.76,0,0,0
+P0163,Potato Chips Large,Snacks & Confectionery,SUP019,24,13.8,9.7,0,0,1
+P0164,Chocolate Bar Large,Snacks & Confectionery,SUP019,24,42.3,31.99,0,1,1
+P0165,Biscuits Large,Snacks & Confectionery,SUP020,24,40.9,30.43,0,0,0
+P0166,Seaweed Snack Large,Snacks & Confectionery,SUP019,24,14.0,10.38,0,0,0
+P0167,Gummies Large,Snacks & Confectionery,SUP021,24,31.1,21.67,0,0,0
+P0168,Crackers Large,Snacks & Confectionery,SUP020,24,11.7,7.65,0,1,0
+P0169,Potato Chips Family Pack,Snacks & Confectionery,SUP020,24,21.9,13.94,0,0,0
+P0170,Chocolate Bar Family Pack,Snacks & Confectionery,SUP021,24,27.1,19.44,0,0,0
+P0171,Biscuits Family Pack,Snacks & Confectionery,SUP019,24,10.6,8.06,0,0,0
+P0172,Seaweed Snack Family Pack,Snacks & Confectionery,SUP019,24,13.4,9.45,0,0,0
+P0173,Gummies Family Pack,Snacks & Confectionery,SUP019,24,12.9,9.23,0,0,0
+P0174,Crackers Family Pack,Snacks & Confectionery,SUP019,24,42.8,27.54,0,0,0
+P0175,Potato Chips Twin Pack,Snacks & Confectionery,SUP019,24,21.5,14.51,0,0,0
+P0176,Bottled Water Small,Beverages,SUP022,24,8.5,6.48,0,0,0
+P0177,Lemon Tea Small,Beverages,SUP023,24,10.4,7.68,0,0,0
+P0178,Cola Small,Beverages,SUP024,24,14.0,9.7,0,0,1
+P0179,Orange Juice Small,Beverages,SUP024,24,6.4,4.53,0,0,1
+P0180,Coffee Can Small,Beverages,SUP023,24,17.4,12.45,0,0,0
+P0181,Sports Drink Small,Beverages,SUP023,24,25.0,19.37,0,0,1
+P0182,Bottled Water Regular,Beverages,SUP023,24,8.1,6.16,0,0,0
+P0183,Lemon Tea Regular,Beverages,SUP023,24,21.3,16.12,0,0,0
+P0184,Cola Regular,Beverages,SUP022,24,6.8,5.17,0,0,0
+P0185,Orange Juice Regular,Beverages,SUP022,24,9.9,7.44,0,0,0
+P0186,Coffee Can Regular,Beverages,SUP023,24,12.2,9.46,0,0,1
+P0187,Sports Drink Regular,Beverages,SUP022,24,10.1,7.31,0,0,1
+P0188,Bottled Water Large,Beverages,SUP023,24,11.0,8.74,0,1,0
+P0189,Lemon Tea Large,Beverages,SUP022,24,45.0,33.43,0,0,0
+P0190,Cola Large,Beverages,SUP022,24,50.8,39.02,0,0,0
+P0191,Orange Juice Large,Beverages,SUP024,24,58.9,43.66,0,0,1
+P0192,Coffee Can Large,Beverages,SUP023,24,7.7,5.69,0,1,0
+P0193,Sports Drink Large,Beverages,SUP023,24,52.5,41.77,0,0,0
+P0194,Bottled Water Family Pack,Beverages,SUP022,24,6.7,5.42,0,0,0
+P0195,Lemon Tea Family Pack,Beverages,SUP024,24,51.1,40.11,0,0,0
+P0196,Cola Family Pack,Beverages,SUP022,24,28.6,19.33,0,0,1
+P0197,Orange Juice Family Pack,Beverages,SUP024,24,36.2,28.21,0,0,0
+P0198,Coffee Can Family Pack,Beverages,SUP023,24,28.0,21.08,0,0,0
+P0199,Sports Drink Family Pack,Beverages,SUP023,24,28.5,21.17,0,0,0
+P0200,Bottled Water Twin Pack,Beverages,SUP023,24,10.2,7.94,0,0,0
+P0201,Dish Soap Small,Household,SUP025,12,87.4,61.16,0,0,0
+P0202,Laundry Liquid Small,Household,SUP026,12,26.1,17.56,0,0,0
+P0203,Toilet Roll Small,Household,SUP027,12,58.4,41.57,0,1,0
+P0204,Kitchen Towel Small,Household,SUP026,12,60.2,42.9,0,0,0
+P0205,Bin Bags Small,Household,SUP025,12,87.4,62.88,0,0,0
+P0206,Cleaner Spray Small,Household,SUP025,12,22.5,15.08,0,1,0
+P0207,Dish Soap Regular,Household,SUP025,12,71.4,54.41,0,0,0
+P0208,Laundry Liquid Regular,Household,SUP025,12,17.3,12.58,0,1,0
+P0209,Toilet Roll Regular,Household,SUP027,12,16.8,11.61,0,0,0
+P0210,Kitchen Towel Regular,Household,SUP025,12,55.4,40.61,0,0,0
+P0211,Bin Bags Regular,Household,SUP025,12,23.8,15.1,0,0,1
+P0212,Cleaner Spray Regular,Household,SUP026,12,59.1,45.42,0,1,0
+P0213,Dish Soap Large,Household,SUP025,12,76.8,53.85,0,0,0
+P0214,Laundry Liquid Large,Household,SUP025,12,26.9,19.8,0,0,1
+P0215,Toilet Roll Large,Household,SUP027,12,18.4,12.67,0,0,0
+P0216,Kitchen Towel Large,Household,SUP026,12,42.3,28.93,0,0,0
+P0217,Bin Bags Large,Household,SUP027,12,78.2,61.61,0,0,1
+P0218,Cleaner Spray Large,Household,SUP025,12,20.5,14.05,0,0,1
+P0219,Dish Soap Family Pack,Household,SUP025,12,60.8,43.78,0,0,0
+P0220,Laundry Liquid Family Pack,Household,SUP026,12,81.1,60.09,0,0,0
+P0221,Toilet Roll Family Pack,Household,SUP027,12,16.1,11.67,0,0,1
+P0222,Kitchen Towel Family Pack,Household,SUP027,12,16.4,12.08,0,0,0
+P0223,Bin Bags Family Pack,Household,SUP025,12,24.5,18.91,0,0,0
+P0224,Cleaner Spray Family Pack,Household,SUP025,12,69.2,47.59,0,0,0
+P0225,Dish Soap Twin Pack,Household,SUP026,12,27.6,19.11,0,1,0
+P0226,Shampoo Small,Health & Beauty,SUP028,6,115.2,69.89,0,1,0
+P0227,Toothpaste Small,Health & Beauty,SUP029,6,23.1,15.52,0,1,0
+P0228,Body Wash Small,Health & Beauty,SUP030,6,26.2,15.97,0,0,0
+P0229,Face Mask Small,Health & Beauty,SUP030,6,66.5,41.57,0,0,0
+P0230,Hand Cream Small,Health & Beauty,SUP029,6,37.7,23.56,0,0,0
+P0231,Vitamins Small,Health & Beauty,SUP030,6,39.3,22.5,0,1,0
+P0232,Shampoo Regular,Health & Beauty,SUP030,6,109.3,72.86,0,1,0
+P0233,Toothpaste Regular,Health & Beauty,SUP028,6,88.5,54.9,0,0,0
+P0234,Body Wash Regular,Health & Beauty,SUP029,6,60.3,36.43,0,0,0
+P0235,Face Mask Regular,Health & Beauty,SUP030,6,29.6,20.01,0,0,0
+P0236,Hand Cream Regular,Health & Beauty,SUP028,6,24.5,15.41,0,0,0
+P0237,Vitamins Regular,Health & Beauty,SUP029,6,64.0,41.36,0,0,1
+P0238,Shampoo Large,Health & Beauty,SUP028,6,57.7,38.41,0,0,0
+P0239,Toothpaste Large,Health & Beauty,SUP028,6,117.1,72.64,0,0,0
+P0240,Body Wash Large,Health & Beauty,SUP028,6,110.5,69.78,0,0,0
+P0241,Face Mask Large,Health & Beauty,SUP028,6,109.4,65.81,0,0,0
+P0242,Hand Cream Large,Health & Beauty,SUP029,6,24.7,17.33,0,0,0
+P0243,Vitamins Large,Health & Beauty,SUP029,6,97.5,62.71,0,0,0
+P0244,Shampoo Family Pack,Health & Beauty,SUP030,6,52.0,31.66,0,0,0
+P0245,Toothpaste Family Pack,Health & Beauty,SUP028,6,111.1,74.29,0,0,0
+P0246,Body Wash Family Pack,Health & Beauty,SUP030,6,48.4,30.63,0,0,0
+P0247,Face Mask Family Pack,Health & Beauty,SUP030,6,85.7,57.25,0,0,0
+P0248,Hand Cream Family Pack,Health & Beauty,SUP028,6,73.8,47.24,0,0,0
+P0249,Vitamins Family Pack,Health & Beauty,SUP028,6,34.0,21.62,0,0,0
+P0250,Shampoo Twin Pack,Health & Beauty,SUP030,6,39.3,24.76,0,0,0
