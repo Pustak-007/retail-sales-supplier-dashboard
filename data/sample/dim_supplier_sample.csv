@@ -1,0 +1,31 @@
+supplier_id,supplier_name,primary_category,contract_lead_days,payment_terms_days
+SUP001,Kowloon Imports,Fresh Produce,3,30
+SUP002,Victoria Distribution,Fresh Produce,1,60
+SUP003,Harbour Distribution,Fresh Produce,1,45
+SUP004,Golden Foods,Meat & Seafood,2,30
+SUP005,Kowloon Fresh Co.,Meat & Seafood,2,30
+SUP006,Peak Distribution,Meat & Seafood,1,30
+SUP007,Pacific Group,Dairy & Chilled,2,45
+SUP008,Silvermine Distribution,Dairy & Chilled,3,60
+SUP009,Pacific Imports,Dairy & Chilled,3,30
+SUP010,Pacific Fresh Co.,Bakery,3,30
+SUP011,Eastern Fresh Co.,Bakery,1,45
+SUP012,Eastern Group,Bakery,3,60
+SUP013,Lion Rock Group,Frozen,1,60
+SUP014,Jade Trading,Frozen,1,60
+SUP015,Silvermine Trading,Frozen,1,60
+SUP016,Sunrise Brands,Grocery (Ambient),3,30
+SUP017,Bauhinia Distribution,Grocery (Ambient),1,60
+SUP018,Pearl River Imports,Grocery (Ambient),2,60
+SUP019,Pearl River Distribution,Snacks & Confectionery,1,45
+SUP020,Victoria Supply,Snacks & Confectionery,3,60
+SUP021,Pearl River Trading,Snacks & Confectionery,1,60
+SUP022,Pearl River Foods,Beverages,2,60
+SUP023,Golden Supply,Beverages,3,60
+SUP024,Lantau Distribution,Beverages,2,60
+SUP025,Orient Distribution,Household,3,45
+SUP026,Lantau Brands,Household,3,30
+SUP027,Pearl River Fresh Co.,Household,1,60
+SUP028,Peak Brands,Health & Beauty,2,60
+SUP029,Eastern Brands,Health & Beauty,3,30
+SUP030,Lantau Fresh Co.,Health & Beauty,3,30
