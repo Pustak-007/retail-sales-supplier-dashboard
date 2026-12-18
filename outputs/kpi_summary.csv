@@ -1,0 +1,19 @@
+kpi,value,definition
+Net sales 2025 (HKD),54978597.03,SUM(net_sales) for 2025
+Net sales growth vs 2024,0.06794129832036555,2025 / 2024 - 1
+Gross margin 2025 (HKD),14497960.06,SUM(net_sales - cogs)
+Gross margin % 2025,0.2637,gross margin / net sales
+Gross margin % change (pts),-0.0019000000000000128,2025 GM% - 2024 GM%
+Like-for-like list price inflation,0.0296,"2025 vs 2024 avg list price, 2025 unit weights"
+Like-for-like unit cost inflation,0.0345,"2025 vs 2024 avg unit cost, 2025 unit weights"
+Promo share of sales 2025,0.1025,promoted net sales / net sales
+Supplier fill rate 2025,0.9391380291589844,units delivered / units ordered
+Supplier OTIF 2025,0.8451907141042546,PO lines in full and on time / PO lines
+Out-of-stock rate 2025,0.042483660130718956,store-SKU-weeks closing at zero / all store-SKU-weeks
+Estimated lost sales to OOS 2025 (HKD),495363.2,see estimate_lost_sales()
+Overstocked store-SKUs (latest week),511.0,weeks cover > 8
+Excess stock above 8 weeks cover (HKD at cost),507445.14999999997,overstocked units above 8 weeks of sales x unit cost
+Out-of-stock store-SKUs (latest week),152.0,closing stock = 0
+Slow-moving SKUs,10.0,< 1 unit/store/week (13w) and > 8 weeks cover
+Slow-mover stock at cost (HKD),57744.409999999996,closing stock value of slow movers
+Rows in fact tables,1805430.0,sales lines + inventory snapshots + PO lines

@@ -1,0 +1,31 @@
+supplier_id,supplier_name,primary_category,sku_count,net_sales_2025,sales_growth,gross_margin_pct_2025,margin_index_vs_category,fill_rate,otif,late_line_rate,avg_days_late,oos_rate,avg_stock_value_cost,score,tier,action,fill_rate_flag
+SUP019,Pearl River Distribution,Snacks & Confectionery,15,2056882.43,0.0943,0.2913,1.038,0.9767,0.9464,0.0253,8.1,0.0003,144400.5,87.7,A,Grow: joint business plan,On target
+SUP002,Victoria Distribution,Fresh Produce,14,3889013.16,0.1049,0.3278,1.039,0.9901,0.9454,0.0353,8.0,0.0746,42756.47,79.7,A,Grow: joint business plan,On target
+SUP015,Silvermine Trading,Frozen,3,770744.55,0.2486,0.2371,0.984,0.9745,0.9474,0.0148,8.5,0.0022,43198.49,79.2,A,Grow: joint business plan,On target
+SUP022,Pearl River Foods,Beverages,8,1344170.08,0.1042,0.236,1.068,0.9611,0.91,0.0404,7.9,0.002,195826.74,76.2,A,Grow: joint business plan,On target
+SUP024,Lantau Distribution,Beverages,5,1829872.94,0.0507,0.2257,1.021,0.9593,0.8879,0.0467,8.1,0.0007,295515.39,66.8,B,Maintain: monitor monthly,On target
+SUP026,Lantau Brands,Household,6,826761.43,-0.1576,0.272,1.043,0.9665,0.8839,0.0742,7.8,0.0008,68565.47,66.5,B,Maintain: monitor monthly,On target
+SUP013,Lion Rock Group,Frozen,15,2304787.74,-0.0017,0.2341,0.972,0.982,0.9116,0.0598,8.1,0.0021,182671.61,64.2,B,Maintain: monitor monthly,On target
+SUP017,Bauhinia Distribution,Grocery (Ambient),9,1749435.13,-0.0015,0.1889,0.988,0.9561,0.9192,0.0286,8.0,0.0009,128605.39,61.2,B,Maintain: monitor monthly,On target
+SUP020,Victoria Supply,Snacks & Confectionery,7,1237841.11,0.0926,0.2656,0.946,0.9489,0.8981,0.0365,8.1,0.0002,158447.7,60.8,B,Maintain: monitor monthly,90-95%: watch
+SUP005,Kowloon Fresh Co.,Meat & Seafood,16,7461746.55,0.1037,0.2527,0.973,0.9686,0.8746,0.0714,8.1,0.0936,98781.11,57.2,B,Maintain: monitor monthly,On target
+SUP001,Kowloon Imports,Fresh Produce,10,3372702.58,0.185,0.2979,0.945,0.9661,0.882,0.0502,8.0,0.0881,34876.92,57.0,B,Maintain: monitor monthly,On target
+SUP016,Sunrise Brands,Grocery (Ambient),12,3856829.19,0.0002,0.197,1.03,0.954,0.8641,0.0712,8.0,0.0014,242821.81,53.8,B,Maintain: monitor monthly,On target
+SUP009,Pacific Imports,Dairy & Chilled,6,1454451.28,0.0429,0.2168,1.019,0.9506,0.8908,0.0292,8.1,0.0365,29013.2,53.5,B,Maintain: monitor monthly,On target
+SUP029,Eastern Brands,Health & Beauty,6,1292561.64,0.0887,0.3278,0.957,0.9533,0.8467,0.0588,8.1,0.0003,162362.62,52.3,B,Maintain: monitor monthly,On target
+SUP021,Pearl River Trading,Snacks & Confectionery,3,434426.07,0.0839,0.274,0.976,0.949,0.8736,0.069,8.1,0.0016,29854.48,52.2,B,Maintain: monitor monthly,90-95%: watch
+SUP012,Eastern Group,Bakery,5,757663.77,-0.0311,0.3835,1.013,0.9653,0.9044,0.0341,7.9,0.1304,6203.69,51.7,B,Maintain: monitor monthly,On target
+SUP030,Lantau Fresh Co.,Health & Beauty,9,1442765.31,0.011,0.3522,1.028,0.9422,0.8582,0.0473,8.0,0.0002,116409.05,50.5,B,Maintain: monitor monthly,90-95%: watch
+SUP025,Orient Distribution,Household,13,3067207.43,0.0301,0.2594,0.995,0.9419,0.8558,0.0561,8.1,0.0001,316450.17,47.3,B,Maintain: monitor monthly,90-95%: watch
+SUP008,Silvermine Distribution,Dairy & Chilled,4,1186642.04,0.1843,0.1946,0.914,0.9501,0.8676,0.0532,8.0,0.0376,28814.36,47.2,B,Maintain: monitor monthly,On target
+SUP006,Peak Distribution,Meat & Seafood,4,1056829.33,0.0246,0.2357,0.908,0.9589,0.8943,0.0534,8.0,0.0809,18100.08,45.0,B,Maintain: monitor monthly,On target
+SUP027,Pearl River Fresh Co.,Household,6,745569.84,-0.036,0.2539,0.974,0.9449,0.8669,0.0497,8.0,0.0003,116282.9,44.5,B,Maintain: monitor monthly,90-95%: watch
+SUP007,Pacific Group,Dairy & Chilled,15,2884540.29,0.0396,0.2183,1.026,0.9385,0.8824,0.025,7.9,0.0394,63637.49,43.7,B,Maintain: monitor monthly,90-95%: watch
+SUP003,Harbour Distribution,Fresh Produce,1,231119.01,0.1511,0.3608,1.144,0.9309,0.8272,0.0617,8.2,0.1062,2614.39,42.2,B,Maintain: monitor monthly,90-95%: watch
+SUP014,Jade Trading,Frozen,7,889655.27,0.0366,0.2616,1.086,0.9254,0.8629,0.0467,8.0,0.0033,63951.08,41.7,B,Maintain: monitor monthly,90-95%: watch
+SUP018,Pearl River Imports,Grocery (Ambient),4,1146266.06,0.0654,0.1756,0.918,0.9216,0.8628,0.0464,8.0,0.0012,78649.38,35.7,C,Review: improvement plan,90-95%: watch
+SUP004,Golden Foods,Meat & Seafood,5,2664910.94,0.1667,0.2884,1.111,0.8087,0.556,0.1383,8.0,0.2176,25971.46,33.7,C,Review: improvement plan,Below 90%: recovery plan
+SUP010,Pacific Fresh Co.,Bakery,14,1483978.41,0.0626,0.3839,1.014,0.9309,0.8551,0.042,8.0,0.1376,13326.61,30.7,C,Review: improvement plan,90-95%: watch
+SUP028,Peak Brands,Health & Beauty,10,1483646.47,0.062,0.3463,1.011,0.7762,0.5088,0.1735,8.0,0.0028,124984.31,27.7,C,Review: improvement plan,Below 90%: recovery plan
+SUP023,Golden Supply,Beverages,12,1407322.61,0.0815,0.2005,0.907,0.7542,0.5656,0.1172,8.1,0.0139,132518.52,21.2,C,Review: improvement plan,Below 90%: recovery plan
+SUP011,Eastern Fresh Co.,Bakery,6,648254.37,0.0762,0.3611,0.953,0.8171,0.573,0.1364,8.0,0.3023,4256.97,19.3,C,Review: improvement plan,Below 90%: recovery plan
